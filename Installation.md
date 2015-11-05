@@ -31,7 +31,7 @@
   	* [Modernizr](https://modernizr.com/) x
 	* [html5shiv](https://github.com/afarkas/html5shiv) x
 
-## SCSS
+## css模块化
 
 已经内置了sass编译，基本实现所有的常用CSS代码块，会根本上改变写CSS的习惯。
 原则上每个大的垂直模块一个独立的SCSS，其内部可以按功能分为多个partial（文件名以`_`开头，可以用`@import`引入）。
