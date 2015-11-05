@@ -25,7 +25,7 @@
 * 不强制使用任何框架
 * 不允许使用除Backbone之外的任何MVC框架
 * 已内置的第三方库
-	* jquery 1.8.3
+	* jquery
 	* [Backbone](https://github.com/jashkenas/backbone) + [Marionette](http://marionettejs.com/) x
   	* [React](https://facebook.github.io/react/docs/getting-started.html) x
   	* [Modernizr](https://modernizr.com/) x
@@ -50,3 +50,8 @@
 
 * 新技术的引入
 * 学习
+
+## 其他
+* [我们为什么要做前后端分离](http://www.atatech.org/articles/15525)
+* [Web 研发模式演变](https://github.com/lifesinger/lifesinger.github.io/issues/184)
+* [也谈基于NodeJS的全栈式开发（基于NodeJS的前端后端分离）](http://www.atatech.org/article/detail/14887/786)
