@@ -21,7 +21,7 @@
 
 ## javascript模块化
 
-* Browserify (支持在浏览器端写node模块，CMD模块标准、Babel支持es6
+* Browserify (支持在浏览器端跑node模块，CMD模块标准、Babel支持es6
 * 不强制使用任何框架
 * 不允许使用除Backbone之外的任何MVC框架
 * 已内置的第三方库
